@@ -21,4 +21,4 @@ body:
   - type: textarea
     id: report
     attributes:
-      label: Report from Larets, if you have one / Отчёт из Ларца, если он есть / הדוח מ־Larets, אם יש
+      label: Report from Larets, if you have one / Отчёт из Ларца, если он есть / הדיווח מ־Larets, אם יש
