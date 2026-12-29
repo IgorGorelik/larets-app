@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://igorgorelik.github.io/larets-app/sitemap.xml
